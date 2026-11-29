@@ -1,0 +1,1 @@
+{"name":"moroccan-order-tools","version":"0.1.0","private":true,"scripts":{"build":"tsc","test":"npm run build && node --test test/*.test.cjs"},"devDependencies":{"typescript":"^5.8.3"}}
